@@ -28,6 +28,7 @@ Each demonstration is implemented as a standalone Foundry test in the `test/` di
 | [`test/ArrayDeletion.t.sol`](test/ArrayDeletion.t.sol) | [`docs/ArrayDeletion.md`](docs/ArrayDeletion.md)    | Improper Array Element Deletion Vulnerability |
 | [`test/BackdoorAssembly.t.sol`](test/BackdoorAssembly.t.sol) | [`docs/BackdoorAssembly.md`](docs/BackdoorAssembly.md)    | Hidden Assembly Backdoor Vulnerability |
 | [`test/BackdoorAssemblyV2.t.sol`](test/BackdoorAssemblyV2.t.sol) | [`docs/BackdoorAssemblyV2.md`](docs/BackdoorAssemblyV2.md)    | Hidden assembly backdoor vulnerability V2 |
+| [`test/Reentrancy.t.sol`](test/Reentrancy.t.sol) | [`docs/Reentrancy.md`](docs/Reentrancy.md)    | Classic reentrancy attack vulnerability |
 
 ## Inspiration
 
